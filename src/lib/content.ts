@@ -542,12 +542,7 @@ export const PROJECTS: Project[] = [
 			'We scan what already exists and sculpt what does not, then clean the model up until it prints well or renders well.',
 		solution:
 			'Scans of real objects turned into printable models, printed and painted miniatures, and characters posed and rendered for pictures.',
-		results: [
-			'PLYMR, a retro website for a shop of 3D printable minis',
-			'Grimdark and fantasy miniatures, printed in grey resin',
-			'A printed ogre, painted as a showcase piece',
-			'A memorial bust printed from photos'
-		],
+		results: [],
 		deliverables: ['3D scanning', '3D sculpting and modeling', 'Printed miniatures', 'Character renders'],
 		cover: {
 			src: 'images/work/plymr-site/cover.webp',

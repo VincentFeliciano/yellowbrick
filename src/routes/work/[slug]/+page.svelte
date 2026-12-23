@@ -55,14 +55,16 @@
 			<h2 class="t-kicker">{headings[2]}</h2>
 			<p class="t-body">{project.solution}</p>
 		</div>
-		<div class="stack gap-s">
-			<h2 class="t-kicker">{headings[3]}</h2>
-			<ul class="bullets t-body">
-				{#each project.results as result (result)}
-					<li>{result}</li>
-				{/each}
-			</ul>
-		</div>
+		{#if project.results.length}
+			<div class="stack gap-s">
+				<h2 class="t-kicker">{headings[3]}</h2>
+				<ul class="bullets t-body">
+					{#each project.results as result (result)}
+						<li>{result}</li>
+					{/each}
+				</ul>
+			</div>
+		{/if}
 	</div>
 
 	<p class="at t-small muted" style={T4.foot}>
