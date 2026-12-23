@@ -1,7 +1,9 @@
 <script lang="ts">
-	import { resolve } from '$app/paths';
+	import { asset, resolve } from '$app/paths';
+	import type { AssetPath } from '$app/types';
 	import { PILLARS, PROCESS, PROJECTS, usd, T3, T4 } from '#lib';
 	import Frame from '#lib/components/Frame.svelte';
+	import Picture from '#lib/components/Picture.svelte';
 	import Placeholder from '#lib/components/Placeholder.svelte';
 	import type { PageProps } from './$types';
 
@@ -31,7 +33,17 @@
 	</div>
 
 	<div class="at" style={T3.a}>
-		<Placeholder label="{service.title} example" />
+		{#if service.image}
+			<Picture
+				src={asset(service.image.src as AssetPath)}
+				alt={service.image.alt}
+				width={service.image.width}
+				height={service.image.height}
+				paper={service.image.paper}
+			/>
+		{:else}
+			<Placeholder label="{service.title} example" />
+		{/if}
 	</div>
 
 	<div class="at stack gap-l" style={T3.b}>
@@ -52,6 +64,9 @@
 			</ul>
 		</div>
 		<a href={start} class="btn">Start a project</a>
+		{#if service.example}
+			<a href={service.example.href} class="more t-body" target="_blank" rel="noopener">{service.example.label}</a>
+		{/if}
 	</div>
 </Frame>
 

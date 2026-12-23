@@ -36,6 +36,10 @@ export type Service = {
 	idealFor: string[];
 	timeline: string;
 	faqs: { q: string; a: string }[];
+	/** A photo for the service page, in place of the placeholder. A file in static/. */
+	image?: { src: string; alt: string; width: number; height: number; paper?: string };
+	/** A live example to link from the service page. */
+	example?: { label: string; href: string };
 };
 
 export const SERVICES: Service[] = [
@@ -170,6 +174,13 @@ export const SERVICES: Service[] = [
 			'Replacement parts and one-off objects'
 		],
 		timeline: 'Depends on size and complexity',
+		image: {
+			src: 'images/work/plymr-site/cover.webp',
+			alt: 'The PLYMR logo in yellow brackets on a dark sunburst beside four grey printed miniatures, with the line Print your own army.',
+			width: 1200,
+			height: 750
+		},
+		example: { label: 'See PLYMR, our 3D print shop', href: 'https://vincentfeliciano.github.io/PLYMR/' },
 		faqs: [
 			{
 				q: 'What materials can you print in?',
