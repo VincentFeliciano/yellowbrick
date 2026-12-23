@@ -543,58 +543,70 @@ export const PROJECTS: Project[] = [
 		solution:
 			'Scans of real objects turned into printable models, printed and painted miniatures, and characters posed and rendered for pictures.',
 		results: [
-			'A full-size lawn jockey scanned and reprinted as a miniature',
-			'Printed miniatures, painted and boxed',
-			'A mascot character as a posed figure and as a cartoon scene',
-			'A cartoon dinosaur modeled for printing'
+			'PLYMR, a retro website for a shop of 3D printable minis',
+			'Grimdark and fantasy miniatures, printed in grey resin',
+			'A printed ogre, painted as a showcase piece',
+			'A memorial bust printed from photos'
 		],
 		deliverables: ['3D scanning', '3D sculpting and modeling', 'Printed miniatures', 'Character renders'],
 		cover: {
-			src: 'images/work/lawn-jockey/cover.webp',
-			wide: 'images/work/lawn-jockey/cover-wide.webp',
-			alt: 'Three printed lawn jockey miniatures: one in blue and white checks, one in red silks with a lantern, one in a pewter finish.'
+			src: 'images/work/plymr-site/cover.webp',
+			wide: 'images/work/plymr-site/cover-wide.webp',
+			alt: 'The PLYMR logo in yellow brackets on a dark sunburst beside four grey printed miniatures, with the line Print your own army.'
 		},
 		gallery: [
 			{
-				title: 'Character figure',
-				note: 'Iris, a one-eyed help desk mascot, as a posed figure on a base, front and back.',
-				src: 'images/work/characters/iris-figure.webp',
-				alt: 'A cartoon girl with one large eye, cat ears, and orange hair, in a teal polo and jeans, waving from a round base. Shown from the front and from behind.'
+				title: 'PLYMR',
+				note: 'A retro website for a shop of 3D printable minis, in black and mustard yellow.',
+				src: 'images/work/plymr-site/cover.webp',
+				alt: 'The PLYMR logo in yellow brackets on a dark sunburst beside four grey printed miniatures, with the line Print your own army.',
+				live: 'https://vincentfeliciano.github.io/PLYMR/'
 			},
 			{
-				title: 'Character scene',
-				note: 'The same character modeled at her desk and drawn with outlines, like a cartoon frame.',
-				src: 'images/work/characters/iris-desk.webp',
-				alt: 'The one-eyed girl typing at a yellow desk with a laptop, a monitor, a name plate reading Iris E., and a framed drawing on the wall.'
+				title: 'Retro promo poster',
+				note: 'Pulp-ad posters made for the shop, one for each miniature.',
+				src: 'images/work/plymr-site/poster.webp',
+				alt: 'A yellow sunburst poster reading Wings of War, with a grey winged knight miniature in a round frame and a Print at home badge.',
+				paper: '#f0c020',
+				width: 1080,
+				height: 1350
 			},
 			{
-				title: 'Dinosaur',
-				note: 'A cartoon dinosaur with a saddle, modeled for printing.',
-				src: 'images/work/characters/dino.webp',
-				alt: 'A grey model of a smiling cartoon dinosaur with spikes down its back, standing on a round pedestal, from two sides.',
-				paper: '#ecebe8'
-			},
-			{
-				title: 'Scan to miniature',
-				note: 'A real lawn jockey, scanned, modeled, printed small, and painted.',
-				src: 'images/work/lawn-jockey/cover.webp',
-				alt: 'Three printed lawn jockey miniatures: one in blue and white checks, one in red silks with a lantern, one in a pewter finish.'
-			},
-			{
-				title: 'The model',
-				note: 'The scan cleaned up into a model that prints.',
-				src: 'images/work/lawn-jockey/model.webp',
-				alt: 'A grey 3D model of a lawn jockey, shown from several sides.'
-			},
-			{
-				title: 'Printed statue',
-				note: 'A park statue as a resin print a few inches tall.',
-				src: 'images/work/plymr/print.webp',
-				alt: 'A 3D-printed miniature of a winged statue holding a bowl, beside a black and yellow card.',
-				paper: '#d9d9d9',
+				title: 'Grimdark miniature',
+				note: 'A winged knight printed in grey resin, ready for paint.',
+				src: 'images/work/plymr-site/winged-knight.webp',
+				alt: 'A grey printed miniature of a winged knight with a halo, raising a flaming sword over a fallen foe, in front of a black and yellow PLYMR card.',
+				paper: '#dcdcda',
 				width: 900,
 				height: 1200
 			},
+			{
+				title: 'Fantasy miniature',
+				note: 'A dwarf wizard with a mushroom staff, printed in grey resin.',
+				src: 'images/work/plymr-site/dwarf-wizard.webp',
+				alt: 'A grey printed miniature of a bearded dwarf wizard swinging a staff topped with a mushroom, in front of a black and yellow PLYMR card.',
+				paper: '#dcdcda',
+				width: 900,
+				height: 1200
+			},
+			{
+				title: 'Painted showcase',
+				note: 'A printed ogre, painted in rust and blood red.',
+				src: 'images/work/plymr-site/painted-ogre.webp',
+				alt: 'A painted miniature of a hulking ogre with rusted armour and a reliquary on its back, on a dark red base.',
+				paper: '#dcdcda',
+				width: 900,
+				height: 1200
+			},
+			{
+				title: 'Memorial bust',
+				note: 'A bust made from photos and printed in white resin.',
+				src: 'images/work/plymr-site/bust.webp',
+				alt: 'A white resin bust of a bearded man in a flat cap and collared shirt, on a round base.',
+				paper: '#dcdcda',
+				width: 900,
+				height: 1200
+			}
 		]
 	},
 	{
